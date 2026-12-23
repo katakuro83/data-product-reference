@@ -1,4 +1,4 @@
-# Data Contract — Customer 360
+# Data Contract - Customer 360
 
 **Status:** Proposed template, not an executed agreement | **Version:** 0.1
 
