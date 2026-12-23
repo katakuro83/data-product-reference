@@ -1,4 +1,4 @@
-# User Stories & Backlog — Customer 360
+# User Stories & Backlog - Customer 360
 
 **Illustrative backlog; MoSCoW is an initial prioritisation aid.**
 
