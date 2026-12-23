@@ -1,4 +1,4 @@
-# Stakeholder Map — Customer 360
+# Stakeholder Map - Customer 360
 
 **Illustrative; validate roles and influence.**
 
