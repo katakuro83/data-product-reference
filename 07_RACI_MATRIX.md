@@ -1,4 +1,4 @@
-# RACI Matrix — Customer 360
+# RACI Matrix - Customer 360
 
 **Illustrative; confirm actual delegations.** R = Responsible, A = Accountable, C = Consulted, I = Informed.
 
