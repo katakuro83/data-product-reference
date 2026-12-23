@@ -1,4 +1,4 @@
-# Product Requirements Document (PRD) — Customer 360
+# Product Requirements Document (PRD) - Customer 360
 
 **Status:** Illustrative
 
