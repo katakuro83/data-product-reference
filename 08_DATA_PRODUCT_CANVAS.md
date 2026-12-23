@@ -1,4 +1,4 @@
-# Data Product Canvas — Customer 360
+# Data Product Canvas - Customer 360
 
 **Illustrative canvas**
 
