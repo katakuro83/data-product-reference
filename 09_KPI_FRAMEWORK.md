@@ -1,4 +1,4 @@
-# KPI Framework — Customer 360
+# KPI Framework - Customer 360
 
 **Proposed framework; targets require baseline and owner approval.**
 
