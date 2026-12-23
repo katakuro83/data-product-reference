@@ -1,4 +1,4 @@
-# Business Requirements Document (BRD) — Customer 360
+# Business Requirements Document (BRD) - Customer 360
 
 **Status:** Illustrative | **Owner:** Proposed Data Product Manager
 
