@@ -1,6 +1,6 @@
-# Minimum Viable Product (MVP) Plan — Customer 360
+# Minimum Viable Product (MVP) Plan - Customer 360
 
-**Status: Proposed — not built or launched.**
+**Status: Proposed - not built or launched.**
 
 ## Objective
 Provide one or two pilot teams with a useful, governed customer-level view, initially focused on approved customer and order data.
