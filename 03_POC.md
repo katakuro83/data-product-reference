@@ -1,4 +1,4 @@
-# Proof of Concept (PoC) Plan — Customer 360
+# Proof of Concept (PoC) Plan - Customer 360
 
 **Status: Proposed — not executed.** Illustrative timebox: 2–3 weeks.
 
